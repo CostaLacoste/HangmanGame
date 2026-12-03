@@ -1,0 +1,15 @@
+/Users/bogdanm/Documents/C#/hangman_game/hangmanGame/obj/Debug/net10.0/hangmanGame.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bogdanm/Documents/C#/hangman_game/hangmanGame/obj/Debug/net10.0/hangmanGame.AssemblyInfoInputs.cache
+/Users/bogdanm/Documents/C#/hangman_game/hangmanGame/obj/Debug/net10.0/hangmanGame.AssemblyInfo.cs
+/Users/bogdanm/Documents/C#/hangman_game/hangmanGame/obj/Debug/net10.0/hangmanGame.csproj.CoreCompileInputs.cache
+/Users/bogdanm/Documents/C#/hangman_game/hangmanGame/obj/Debug/net10.0/hangmanGame.sourcelink.json
+/Users/bogdanm/Documents/C#/hangman_game/hangmanGame/bin/Debug/net10.0/hangmanGame
+/Users/bogdanm/Documents/C#/hangman_game/hangmanGame/bin/Debug/net10.0/hangmanGame.deps.json
+/Users/bogdanm/Documents/C#/hangman_game/hangmanGame/bin/Debug/net10.0/hangmanGame.runtimeconfig.json
+/Users/bogdanm/Documents/C#/hangman_game/hangmanGame/bin/Debug/net10.0/hangmanGame.dll
+/Users/bogdanm/Documents/C#/hangman_game/hangmanGame/bin/Debug/net10.0/hangmanGame.pdb
+/Users/bogdanm/Documents/C#/hangman_game/hangmanGame/obj/Debug/net10.0/hangmanGame.dll
+/Users/bogdanm/Documents/C#/hangman_game/hangmanGame/obj/Debug/net10.0/refint/hangmanGame.dll
+/Users/bogdanm/Documents/C#/hangman_game/hangmanGame/obj/Debug/net10.0/hangmanGame.pdb
+/Users/bogdanm/Documents/C#/hangman_game/hangmanGame/obj/Debug/net10.0/hangmanGame.genruntimeconfig.cache
+/Users/bogdanm/Documents/C#/hangman_game/hangmanGame/obj/Debug/net10.0/ref/hangmanGame.dll
